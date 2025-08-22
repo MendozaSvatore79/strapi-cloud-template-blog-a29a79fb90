@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "stylehubs",
+  "info": {
+    "singularName": "stylehub",
+    "pluralName": "stylehubs",
+    "displayName": "Stylehub"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "dd": {
+      "type": "string"
+    }
+  }
+}
