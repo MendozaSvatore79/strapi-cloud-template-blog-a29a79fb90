@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cretes",
+  "info": {
+    "singularName": "crete",
+    "pluralName": "cretes",
+    "displayName": "crete"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "lol": {
+      "type": "string"
+    }
+  }
+}
